@@ -20,6 +20,7 @@ export interface ToastItem {
 	stickerId?: StickerId;
 }
 
+// Tempat data yang disimpan di localStorage 
 const STORAGE_KEY = 'cloudberry_corner_v1';
 
 function makeEmptyPlots(): GardenPlot[] {
