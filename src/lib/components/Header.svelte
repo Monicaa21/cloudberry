@@ -58,7 +58,7 @@
         </span>
         <span class="brand-text">
           <strong>Cloudberry</strong>
-          <small>Cozy Corner by Monica</small>
+          <small>Cozy Corner</small>
         </span>
       </a>
 
