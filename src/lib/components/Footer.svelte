@@ -53,8 +53,9 @@
       </div>
 
       <div class="footer-copy">
-        <strong>Cloudberry Corner</strong>
+        <strong>&copy; {new Date().getFullYear()} Cloudberry Corner.</strong>
         <p>Made for quiet afternoons, gentle breaks, and soft pastel joy. Everything saves automatically in your browser.</p>
+        <p>~ Mone</p>
       </div>
 
       <div class="footer-actions">
